@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Bexultan
 
-<!--
-**Bexultan-06/Bexultan-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Statistics in Data Science at SDU University in Kaskelen, Kazakhstan. I like working with real data: collecting it, cleaning it and finding out what it says.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, pandas, NumPy, scikit-learn, XGBoost, scipy, requests, BeautifulSoup
+
+## My portfolio
+
+- [Data science portfolio](https://github.com/Bexultan-06/Data_science_portfolio): three projects with code, data and short write-ups
+  - Bank term deposit prediction
+  - Anime ratings from MyAnimeList (data scraped by me)
+  - Used Toyota prices on kolesa.kz
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/bexultan-khamidulla-a37032341
+- Email: bhamidulla29@gmail.com
